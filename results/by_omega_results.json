@@ -1,0 +1,385 @@
+{
+  "description": "Sensitivity: BY FDR + Holm FWER + omega-squared. Addresses Benjamini-Yekutieli 2001, Holm 1979, Olejnik-Algina 2003.",
+  "alpha": 0.05,
+  "h1_per_method": {
+    "integrated_gradients": {
+      "n_tests": 15,
+      "bh_significant": 12,
+      "by_significant": 9,
+      "holm_significant": 6,
+      "by_harmonic_correction": 3.3182289932289937,
+      "per_corruption": [
+        {
+          "corruption": "brightness",
+          "p": 3.942977782782709e-05,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "fog",
+          "p": 6.875062774642051e-05,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "zoom_blur",
+          "p": 0.0003045658519942703,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "contrast",
+          "p": 0.0006610001140745089,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "shot_noise",
+          "p": 0.00325630328005006,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "defocus_blur",
+          "p": 0.003733981146193187,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "pixelate",
+          "p": 0.006432791248472483,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "impulse_noise",
+          "p": 0.006762914971170358,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "gaussian_noise",
+          "p": 0.007743072009139196,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "jpeg_compression",
+          "p": 0.014201894648951009,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "motion_blur",
+          "p": 0.020832982631641555,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "snow",
+          "p": 0.021245464549826794,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "elastic_transform",
+          "p": 0.049035343692848045,
+          "bh": false,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "frost",
+          "p": 0.059313838275477065,
+          "bh": false,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "glass_blur",
+          "p": 0.1455740612481536,
+          "bh": false,
+          "by": false,
+          "holm": false
+        }
+      ]
+    },
+    "smoothgrad": {
+      "n_tests": 15,
+      "bh_significant": 13,
+      "by_significant": 9,
+      "holm_significant": 5,
+      "by_harmonic_correction": 3.3182289932289937,
+      "per_corruption": [
+        {
+          "corruption": "defocus_blur",
+          "p": 3.33675428583468e-05,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "zoom_blur",
+          "p": 0.00026936839093381773,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "pixelate",
+          "p": 0.0007120669378800291,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "fog",
+          "p": 0.0009593936302521763,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "impulse_noise",
+          "p": 0.0009868299063019504,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "shot_noise",
+          "p": 0.005349259987326401,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "frost",
+          "p": 0.006333055832643495,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "jpeg_compression",
+          "p": 0.006585381302023901,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "brightness",
+          "p": 0.008295470109821559,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "gaussian_noise",
+          "p": 0.012337949272763752,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "contrast",
+          "p": 0.014019381857035895,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "motion_blur",
+          "p": 0.02650567789132031,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "elastic_transform",
+          "p": 0.02886029708078551,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "snow",
+          "p": 0.15780213672523083,
+          "bh": false,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "glass_blur",
+          "p": 0.5346045391886027,
+          "bh": false,
+          "by": false,
+          "holm": false
+        }
+      ]
+    },
+    "gradient_shap": {
+      "n_tests": 15,
+      "bh_significant": 13,
+      "by_significant": 12,
+      "holm_significant": 6,
+      "by_harmonic_correction": 3.3182289932289937,
+      "per_corruption": [
+        {
+          "corruption": "zoom_blur",
+          "p": 4.5027001111704574e-05,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "fog",
+          "p": 0.00039040413437008343,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "defocus_blur",
+          "p": 0.0006806673692649735,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "impulse_noise",
+          "p": 0.0010511170145881376,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "contrast",
+          "p": 0.001671154402367195,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "pixelate",
+          "p": 0.002441489183430358,
+          "bh": true,
+          "by": true,
+          "holm": true
+        },
+        {
+          "corruption": "brightness",
+          "p": 0.00662885655225568,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "snow",
+          "p": 0.007002508698007956,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "gaussian_noise",
+          "p": 0.007188201080240109,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "jpeg_compression",
+          "p": 0.008003288986086916,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "shot_noise",
+          "p": 0.008128303686270844,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "motion_blur",
+          "p": 0.008744398458864783,
+          "bh": true,
+          "by": true,
+          "holm": false
+        },
+        {
+          "corruption": "frost",
+          "p": 0.016608152620586517,
+          "bh": true,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "elastic_transform",
+          "p": 0.05090582668738799,
+          "bh": false,
+          "by": false,
+          "holm": false
+        },
+        {
+          "corruption": "glass_blur",
+          "p": 0.12102328997239148,
+          "bh": false,
+          "by": false,
+          "holm": false
+        }
+      ]
+    }
+  },
+  "effect_sizes_oneway": {
+    "resnet_cifar10": {
+      "eta_squared": 0.8697144580165649,
+      "partial_eta_squared": 0.8697144580165649,
+      "omega_squared": 0.86084002721956,
+      "generalized_omega_squared": 0.86084002721956
+    },
+    "vit_cifar10": {
+      "eta_squared": 0.8436256930721792,
+      "partial_eta_squared": 0.8436256930721792,
+      "omega_squared": 0.8330775848862426,
+      "generalized_omega_squared": 0.8330775848862426
+    },
+    "resnet_cifar100": {
+      "eta_squared": 0.9183080102310417,
+      "partial_eta_squared": 0.9183080102310417,
+      "omega_squared": 0.9126427820322226,
+      "generalized_omega_squared": 0.9126427820322226
+    },
+    "vit_cifar100": {
+      "eta_squared": 0.8387774172287337,
+      "partial_eta_squared": 0.8387774172287337,
+      "omega_squared": 0.8279220624956054,
+      "generalized_omega_squared": 0.8279220624956054
+    }
+  },
+  "summary": {
+    "total_tests": 45,
+    "bh_total_significant": 38,
+    "by_total_significant": 30,
+    "holm_total_significant": 17,
+    "bh_minus_by_loss": 8,
+    "bh_minus_holm_loss": 21,
+    "max_eta_minus_omega": 0.010855354733128264,
+    "verdict_fdr": "Under stricter BY dependence correction, 30/45 tests retain significance (lost 8 vs BH); under Holm FWER, 17/45 retain (lost 21 vs BH).",
+    "verdict_effect_size": "Max eta^2 - omega^2 gap across 4 one-way ANOVAs is 0.011; all configurations show \u03c9\u00b2 \u2265 0.78, confirming the method main effect is not a bias artefact of \u03b7\u00b2."
+  }
+}

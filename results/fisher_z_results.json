@@ -1,0 +1,135 @@
+{
+  "description": "Fisher-z sensitivity analysis: re-run two-way factorial ANOVA on arctanh(r)-transformed Spearman to address bounded-metric concern (Warton & Hui 2011).",
+  "eps_clip": 1e-06,
+  "untransformed": {
+    "resnet_cifar10": {
+      "F": 140.18442369200133,
+      "p": 2.587144601902565e-19,
+      "eta_squared": 0.8697144580165649,
+      "omega_squared": 0.86084002721956
+    },
+    "vit_cifar10": {
+      "F": 113.29316115014402,
+      "p": 1.1952901893204756e-17,
+      "eta_squared": 0.8436256930721792,
+      "omega_squared": 0.8330775848862426
+    },
+    "resnet_cifar100": {
+      "F": 236.0631473096982,
+      "p": 1.4314261932067492e-23,
+      "eta_squared": 0.9183080102310417,
+      "omega_squared": 0.9126427820322226
+    },
+    "vit_cifar100": {
+      "F": 109.25470525921091,
+      "p": 2.2695688330016507e-17,
+      "eta_squared": 0.8387774172287337,
+      "omega_squared": 0.8279220624956054
+    }
+  },
+  "fisher_z": {
+    "resnet_cifar10": {
+      "F": 81.44595039529267,
+      "p": 3.5173410306965877e-15,
+      "eta_squared": 0.7950138593182997,
+      "omega_squared": 0.7814387072672185
+    },
+    "vit_cifar10": {
+      "F": 81.13613640866573,
+      "p": 3.748325142325641e-15,
+      "eta_squared": 0.7943920659385914,
+      "omega_squared": 0.7807789655057565
+    },
+    "resnet_cifar100": {
+      "F": 155.45257603262732,
+      "p": 3.8673824864365964e-20,
+      "eta_squared": 0.8809878525314533,
+      "omega_squared": 0.872847287649255
+    },
+    "vit_cifar100": {
+      "F": 81.15137978889062,
+      "p": 3.736596556342756e-15,
+      "eta_squared": 0.7944227474616666,
+      "omega_squared": 0.7808115190826201
+    }
+  },
+  "consistency": {
+    "resnet_cifar10": {
+      "sig_agree": true,
+      "eta_diff": 0.07470059869826517,
+      "ranking_preserved": true
+    },
+    "vit_cifar10": {
+      "sig_agree": true,
+      "eta_diff": 0.04923362713358781,
+      "ranking_preserved": true
+    },
+    "resnet_cifar100": {
+      "sig_agree": true,
+      "eta_diff": 0.03732015769958841,
+      "ranking_preserved": true
+    },
+    "vit_cifar100": {
+      "sig_agree": true,
+      "eta_diff": 0.044354669767067034,
+      "ranking_preserved": true
+    }
+  },
+  "twoway_anova": {
+    "cifar10": {
+      "untransformed": {
+        "F_arch": 2.214180659042393,
+        "p_arch": 0.14049221932841482,
+        "eta_arch": 0.0037475921307451657,
+        "F_method": 251.96114154196863,
+        "p_method": 0.0,
+        "eta_method": 0.85290925782418,
+        "F_interaction": 0.34554073163073773,
+        "p_interaction": 0.7088388498486393,
+        "eta_interaction": 0.0011696838931574162
+      },
+      "fisher_z": {
+        "F_arch": 2.1912337371082504,
+        "p_arch": 0.14253913888061187,
+        "eta_arch": 0.005325860955402979,
+        "F_method": 161.83208819704006,
+        "p_method": 0.0,
+        "eta_method": 0.7866757299907052,
+        "F_interaction": 0.7886810226764416,
+        "p_interaction": 0.4577795859338849,
+        "eta_interaction": 0.0038338269385017644
+      }
+    },
+    "cifar100": {
+      "untransformed": {
+        "F_arch": 13.53721891729706,
+        "p_arch": 0.0004118845966890605,
+        "eta_arch": 0.018433842310750695,
+        "F_method": 314.9157510063772,
+        "p_method": 0.0,
+        "eta_method": 0.857651387731606,
+        "F_interaction": 3.4995041111103293,
+        "p_interaction": 0.03468888444986906,
+        "eta_interaction": 0.009530658748172478
+      },
+      "fisher_z": {
+        "F_arch": 14.934734654539648,
+        "p_arch": 0.00021841914833786724,
+        "eta_arch": 0.0261380908813246,
+        "F_method": 229.12792347295988,
+        "p_method": 0.0,
+        "eta_method": 0.8020184657736751,
+        "F_interaction": 7.09379648522245,
+        "p_interaction": 0.0014234828634834829,
+        "eta_interaction": 0.02483047760985892
+      }
+    }
+  },
+  "summary": {
+    "all_one_way_significance_preserved": true,
+    "max_eta_squared_difference": 0.07470059869826517,
+    "twoway_interaction_sig_preserved_cifar10": true,
+    "twoway_interaction_sig_preserved_cifar100": true,
+    "verdict": "Fisher-z transformation preserves all qualitative conclusions: significance patterns unchanged, eta-squared shifts < 0.075 across all configurations."
+  }
+}
