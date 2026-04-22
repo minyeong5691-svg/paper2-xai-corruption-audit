@@ -1,0 +1,44 @@
+# Paper 2: OOD x SHAP Systematic Audit — Python dependencies
+# Python 3.12+
+
+# Core ML
+torch>=2.5.0
+torchvision>=0.20.0
+torchaudio>=2.5.0
+
+# XAI methods
+shap>=0.45.0
+captum>=0.7.0
+lime>=0.2.0
+
+# Scientific
+numpy>=2.0.0
+scipy>=1.13.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+statsmodels>=0.14.0
+pingouin>=0.5.4
+
+# Visualization
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Data I/O
+h5py>=3.11.0
+pyarrow>=17.0.0
+requests>=2.32.0
+tqdm>=4.66.0
+
+# Pretrained model hub
+timm>=1.0.0
+huggingface-hub>=0.25.0
+
+# Reproducibility
+pyyaml>=6.0.0
+
+# Notes:
+# - PyTorch CUDA 12.4 build required (for RTX 4070 Laptop CUDA 13.2 driver)
+# - Install command:
+#     pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+#     pip install -r requirements.txt
+# - Verify GPU: python env_verify.py

@@ -1,0 +1,62 @@
+# Raw CIFAR-C data (public — available from Hendrycks & Dietterich 2019 via Zenodo)
+*.tar
+*.tar.gz
+data/
+raw_data/
+cifar10c/
+cifar100c/
+cifar10_clean/
+cifar100_clean/
+
+# Attribution arrays (not deposited due to size ~120GB)
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+attribution_arrays/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# LaTeX build artefacts (manuscript lives elsewhere)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+
+# Secrets
+.env
+*.key
+credentials.json
+api_keys.txt

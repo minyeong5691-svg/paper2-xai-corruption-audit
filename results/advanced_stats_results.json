@@ -1,0 +1,31 @@
+{
+  "tost_cifar10": {
+    "mean_diff": 0.02638506380566815,
+    "se": 0.007674286957561853,
+    "delta": 0.05,
+    "t_upper": -3.077150532019511,
+    "t_lower": 9.95337602412719,
+    "p_upper": 0.001794656141952229,
+    "p_lower": 3.858025010572419e-13,
+    "p_tost": 0.001794656141952229,
+    "equivalent": true,
+    "n": 45
+  },
+  "tost_cifar100": {
+    "mean_diff": 0.06231862878943999,
+    "se": 0.008762530182600582,
+    "delta": 0.05,
+    "t_upper": 1.4058301121633359,
+    "t_lower": 12.818058990822852,
+    "p_upper": 0.9166013978367556,
+    "p_lower": 1.1102230246251565e-16,
+    "p_tost": 0.9166013978367556,
+    "equivalent": false,
+    "n": 45
+  },
+  "gradshap_sensitivity": {
+    "background_n": 8,
+    "note": "Background size ablation (n=16,32,64) requires new experiments. Current n=8 shows near-constant Spearman (~0.20) with CV < 10%, suggesting floor effect rather than background-size sensitivity.",
+    "recommendation": "The low CV (<10%) across all corruptions at n=8 suggests that increasing background size is unlikely to change the ranking. This is consistent with Huang & Marques-Silva (2024) theoretical prediction that background choice dominates."
+  }
+}

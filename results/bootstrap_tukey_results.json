@@ -1,0 +1,206 @@
+{
+  "cifar10": {
+    "resnet_cifar10": {
+      "bootstrap_ci": {
+        "integrated_gradients": {
+          "mean": 0.44829953442191667,
+          "ci_95_lower": 0.3973529198939252,
+          "ci_95_upper": 0.49271359144890436,
+          "ci_width": 0.09536067155497918
+        },
+        "smoothgrad": {
+          "mean": 0.7047494988563953,
+          "ci_95_lower": 0.6592565611170288,
+          "ci_95_upper": 0.7488412070463896,
+          "ci_width": 0.08958464592936077
+        },
+        "gradient_shap": {
+          "mean": 0.20184973281740523,
+          "ci_95_lower": 0.19527510403199744,
+          "ci_95_upper": 0.20801992344772532,
+          "ci_width": 0.012744819415727887
+        }
+      },
+      "tukey_hsd": [
+        {
+          "pair": "integr vs smooth",
+          "diff": -0.2564499644344786,
+          "q_stat": 12.07459204389277,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "integr vs gradie",
+          "diff": 0.24644980160451144,
+          "q_stat": 11.603748201856659,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "smooth vs gradie",
+          "diff": 0.50289976603899,
+          "q_stat": 23.678340245749425,
+          "q_critical": 3.44,
+          "significant": true
+        }
+      ],
+      "shapiro_wilk": {
+        "W": 0.9474118385371805,
+        "p": 0.04056502819856955,
+        "normal": false
+      }
+    },
+    "vit_cifar10": {
+      "bootstrap_ci": {
+        "integrated_gradients": {
+          "mean": 0.4327779870244627,
+          "ci_95_lower": 0.3857255019753926,
+          "ci_95_upper": 0.48452839057860997,
+          "ci_width": 0.09880288860321734
+        },
+        "smoothgrad": {
+          "mean": 0.6575243165661032,
+          "ci_95_lower": 0.6050538987792833,
+          "ci_95_upper": 0.7076496646735077,
+          "ci_width": 0.10259576589422437
+        },
+        "gradient_shap": {
+          "mean": 0.18544127108814695,
+          "ci_95_lower": 0.18065032016297128,
+          "ci_95_upper": 0.19048547370298174,
+          "ci_width": 0.009835153540010466
+        }
+      },
+      "tukey_hsd": [
+        {
+          "pair": "integr vs smooth",
+          "diff": -0.22474632954164053,
+          "q_stat": 10.13072122083215,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "integr vs gradie",
+          "diff": 0.24733671593631573,
+          "q_stat": 11.149011073672357,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "smooth vs gradie",
+          "diff": 0.47208304547795626,
+          "q_stat": 21.27973229450451,
+          "q_critical": 3.44,
+          "significant": true
+        }
+      ],
+      "shapiro_wilk": {
+        "W": 0.9240122044035017,
+        "p": 0.005797091823796377,
+        "normal": false
+      }
+    }
+  },
+  "cifar100": {
+    "resnet_cifar100": {
+      "bootstrap_ci": {
+        "integrated_gradients": {
+          "mean": 0.4352469623408041,
+          "ci_95_lower": 0.38254649234864124,
+          "ci_95_upper": 0.4784555735918443,
+          "ci_width": 0.09590908124320308
+        },
+        "smoothgrad": {
+          "mean": 0.7667241720056794,
+          "ci_95_lower": 0.7257046478524751,
+          "ci_95_upper": 0.8050907063194797,
+          "ci_width": 0.07938605846700453
+        },
+        "gradient_shap": {
+          "mean": 0.20388253469911258,
+          "ci_95_lower": 0.19646121415904863,
+          "ci_95_upper": 0.21116039339615958,
+          "ci_width": 0.014699179237110949
+        }
+      },
+      "tukey_hsd": [
+        {
+          "pair": "integr vs smooth",
+          "diff": -0.3314772096648753,
+          "q_stat": 18.00252893541523,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "integr vs gradie",
+          "diff": 0.23136442764169154,
+          "q_stat": 12.565403236790583,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "smooth vs gradie",
+          "diff": 0.5628416373065669,
+          "q_stat": 30.567932172205815,
+          "q_critical": 3.44,
+          "significant": true
+        }
+      ],
+      "shapiro_wilk": {
+        "W": 0.9263929128092749,
+        "p": 0.007009055632912023,
+        "normal": false
+      }
+    },
+    "vit_cifar100": {
+      "bootstrap_ci": {
+        "integrated_gradients": {
+          "mean": 0.41265198685249455,
+          "ci_95_lower": 0.36293678583654937,
+          "ci_95_upper": 0.46167477168130056,
+          "ci_width": 0.09873798584475119
+        },
+        "smoothgrad": {
+          "mean": 0.6417841711420199,
+          "ci_95_lower": 0.5845519889582137,
+          "ci_95_upper": 0.6977064660214584,
+          "ci_width": 0.11315447706324466
+        },
+        "gradient_shap": {
+          "mean": 0.16446162468276151,
+          "ci_95_lower": 0.15820250908469305,
+          "ci_95_upper": 0.17135210834424286,
+          "ci_width": 0.01314959925954981
+        }
+      },
+      "tukey_hsd": [
+        {
+          "pair": "integr vs smooth",
+          "diff": -0.22913218428952536,
+          "q_stat": 10.032492795445872,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "integr vs gradie",
+          "diff": 0.24819036216973303,
+          "q_stat": 10.86695013224633,
+          "q_critical": 3.44,
+          "significant": true
+        },
+        {
+          "pair": "smooth vs gradie",
+          "diff": 0.4773225464592584,
+          "q_stat": 20.899442927692203,
+          "q_critical": 3.44,
+          "significant": true
+        }
+      ],
+      "shapiro_wilk": {
+        "W": 0.9145337708462763,
+        "p": 0.0027737997923516374,
+        "normal": false
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Systematic Vulnerability Audit of Post-Hoc XAI under Common Corruptions: Analysis Pipeline"
+authors:
+  - family-names: Kim
+    given-names: Minyeong
+    email: win198@naver.com
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/minyeong5691-svg/paper2-xai-corruption-audit"
+abstract: >-
+  Analysis pipeline and statistical scripts supporting the factorial audit of
+  five post-hoc attribution methods (Integrated Gradients, Grad-CAM, SmoothGrad,
+  GradientSHAP, LIME) under fifteen common corruptions at five severity levels
+  on CIFAR-10-C and CIFAR-100-C, across ResNet-50 and ViT-B/16 classifiers.
+keywords:
+  - "Explainable Artificial Intelligence"
+  - "Attribution Stability"
+  - "Distribution Shift"
+  - "Common Corruptions"
+  - "Vision Transformer"
+  - "Model-Agnostic Explanation"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kim
+      given-names: Minyeong
+  title: "Systematic Vulnerability Audit of Post-Hoc XAI under Common Corruptions: A Factor Analysis Across Vision Benchmarks"
+  year: 2026
+  notes: "Under review at Applied Intelligence (Springer Nature)"

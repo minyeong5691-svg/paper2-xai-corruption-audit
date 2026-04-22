@@ -1,0 +1,156 @@
+{
+  "resnet_cifar10": {
+    "friedman_stat": 30.0,
+    "friedman_p": 3.0590232050182594e-07,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "nemenyi_cd": 0.8555426348230694,
+    "pairwise": [
+      {
+        "pair": "IG vs SmoothGrad",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "IG vs GradSHAP",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "SmoothGrad vs GradSHAP",
+        "rank_diff": 2.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      }
+    ],
+    "n_blocks": 15,
+    "n_treatments": 3
+  },
+  "vit_cifar10": {
+    "friedman_stat": 30.0,
+    "friedman_p": 3.0590232050182594e-07,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "nemenyi_cd": 0.8555426348230694,
+    "pairwise": [
+      {
+        "pair": "IG vs SmoothGrad",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "IG vs GradSHAP",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "SmoothGrad vs GradSHAP",
+        "rank_diff": 2.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      }
+    ],
+    "n_blocks": 15,
+    "n_treatments": 3
+  },
+  "resnet_cifar100": {
+    "friedman_stat": 30.0,
+    "friedman_p": 3.0590232050182594e-07,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "nemenyi_cd": 0.8555426348230694,
+    "pairwise": [
+      {
+        "pair": "IG vs SmoothGrad",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "IG vs GradSHAP",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "SmoothGrad vs GradSHAP",
+        "rank_diff": 2.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      }
+    ],
+    "n_blocks": 15,
+    "n_treatments": 3
+  },
+  "vit_cifar100": {
+    "friedman_stat": 30.0,
+    "friedman_p": 3.0590232050182594e-07,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "nemenyi_cd": 0.8555426348230694,
+    "pairwise": [
+      {
+        "pair": "IG vs SmoothGrad",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "IG vs GradSHAP",
+        "rank_diff": 1.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      },
+      {
+        "pair": "SmoothGrad vs GradSHAP",
+        "rank_diff": 2.0,
+        "critical_difference": 0.8555426348230694,
+        "significant": true
+      }
+    ],
+    "n_blocks": 15,
+    "n_treatments": 3
+  },
+  "pooled_cifar10": {
+    "friedman_stat": 60.0,
+    "friedman_p": 9.357622968840163e-14,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "n_blocks": 30
+  },
+  "pooled_cifar100": {
+    "friedman_stat": 60.0,
+    "friedman_p": 9.357622968840163e-14,
+    "significant": true,
+    "mean_ranks": {
+      "IG": 2.0,
+      "SmoothGrad": 1.0,
+      "GradSHAP": 3.0
+    },
+    "n_blocks": 30
+  }
+}

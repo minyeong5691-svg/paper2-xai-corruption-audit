@@ -1,0 +1,88 @@
+{
+  "resnet_cifar10": {
+    "converged": false,
+    "error": "'MixedLMResults' object has no attribute 'ngrp'"
+  },
+  "vit_cifar10": {
+    "converged": false,
+    "error": "'MixedLMResults' object has no attribute 'ngrp'"
+  },
+  "resnet_cifar100": {
+    "converged": false,
+    "error": "'MixedLMResults' object has no attribute 'ngrp'"
+  },
+  "vit_cifar100": {
+    "converged": false,
+    "error": "'MixedLMResults' object has no attribute 'ngrp'"
+  },
+  "pooled_cifar10": {
+    "converged": true,
+    "icc": 0.41628322545701846,
+    "aic": NaN,
+    "interaction_params": {
+      "Intercept": {
+        "coef": 0.44829953442191667,
+        "p": 1.1303124009032476e-94
+      },
+      "C(method)[T.1]": {
+        "coef": 0.25644996443447854,
+        "p": 8.355976671981666e-28
+      },
+      "C(method)[T.2]": {
+        "coef": -0.2464498016045114,
+        "p": 8.363914666599585e-26
+      },
+      "C(architecture)[T.1]": {
+        "coef": -0.015521547397454148,
+        "p": 0.5082996657056364
+      },
+      "C(method)[T.1]:C(architecture)[T.1]": {
+        "coef": -0.03170363489283799,
+        "p": 0.33938044315623317
+      },
+      "C(method)[T.2]:C(architecture)[T.1]": {
+        "coef": -0.0008869143318040517,
+        "p": 0.9786773232274316
+      },
+      "corruption Var": {
+        "coef": 0.7131596068708932,
+        "p": 0.05026406256525893
+      }
+    }
+  },
+  "pooled_cifar100": {
+    "converged": true,
+    "icc": 0.4588972494546712,
+    "aic": NaN,
+    "interaction_params": {
+      "Intercept": {
+        "coef": 0.43524696234080407,
+        "p": 9.676856409441685e-98
+      },
+      "C(method)[T.1]": {
+        "coef": 0.3314772096648755,
+        "p": 3.0215197103788674e-53
+      },
+      "C(method)[T.2]": {
+        "coef": -0.2313644276416915,
+        "p": 8.096047312469518e-27
+      },
+      "C(architecture)[T.1]": {
+        "coef": -0.022594975488309316,
+        "p": 0.2950869641231971
+      },
+      "C(method)[T.1]:C(architecture)[T.1]": {
+        "coef": -0.10234502537535017,
+        "p": 0.0007979734599882004
+      },
+      "C(method)[T.2]:C(architecture)[T.1]": {
+        "coef": -0.016825934528041812,
+        "p": 0.5814085870672678
+      },
+      "corruption Var": {
+        "coef": 0.8480778354798418,
+        "p": 0.04353542639031291
+      }
+    }
+  }
+}

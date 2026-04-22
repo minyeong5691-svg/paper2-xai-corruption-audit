@@ -1,0 +1,535 @@
+{
+  "all_data_summary": {
+    "resnet_cifar10": {
+      "integrated_gradients": {
+        "gaussian_noise": 0.36641630654805235,
+        "shot_noise": 0.3945266272244908,
+        "impulse_noise": 0.45654140332604776,
+        "defocus_blur": 0.5587790948302702,
+        "glass_blur": 0.39843583208513017,
+        "motion_blur": 0.42443560548730924,
+        "zoom_blur": 0.4340490671399051,
+        "snow": 0.3968552619062848,
+        "frost": 0.20582966783524018,
+        "fog": 0.5736727096182324,
+        "brightness": 0.5842324423438476,
+        "contrast": 0.5681459029548582,
+        "elastic_transform": 0.37877148987773573,
+        "pixelate": 0.5168704095998881,
+        "jpeg_compression": 0.46693119555145746
+      },
+      "grad_cam": {
+        "gaussian_noise": 0.4002588235294118,
+        "shot_noise": 0.43463529411764706,
+        "impulse_noise": 0.40441176470588236,
+        "defocus_blur": 0.6626411764705882,
+        "glass_blur": 0.4042823529411764,
+        "motion_blur": 0.49271176470588235,
+        "zoom_blur": 0.49632941176470585,
+        "snow": 0.6164294117647058,
+        "frost": 0.5470647058823529,
+        "fog": 0.7428176470588236,
+        "brightness": 0.9057529411764705,
+        "contrast": 0.6031705882352942,
+        "elastic_transform": 0.5789705882352941,
+        "pixelate": 0.6132352941176471,
+        "jpeg_compression": 0.5312117647058824
+      },
+      "smoothgrad": {
+        "gaussian_noise": 0.5488805449213344,
+        "shot_noise": 0.6072787478048507,
+        "impulse_noise": 0.5326575316887033,
+        "defocus_blur": 0.795909926687875,
+        "glass_blur": 0.6382422846552647,
+        "motion_blur": 0.6908927988304884,
+        "zoom_blur": 0.7126617757938882,
+        "snow": 0.74839777380447,
+        "frost": 0.7233220627130095,
+        "fog": 0.7467676041586515,
+        "brightness": 0.9116574721795059,
+        "contrast": 0.6497345908158209,
+        "elastic_transform": 0.7204463273282865,
+        "pixelate": 0.7981811709996268,
+        "jpeg_compression": 0.7462118704641529
+      },
+      "gradient_shap": {
+        "gaussian_noise": 0.19442036070989746,
+        "shot_noise": 0.20204151493419698,
+        "impulse_noise": 0.19192447745662025,
+        "defocus_blur": 0.2189426711438943,
+        "glass_blur": 0.19040682000507328,
+        "motion_blur": 0.19931943548461442,
+        "zoom_blur": 0.20152287373189118,
+        "snow": 0.20811016021014955,
+        "frost": 0.1860203100646533,
+        "fog": 0.19805502672414269,
+        "brightness": 0.2251359270673648,
+        "contrast": 0.18357602567948508,
+        "elastic_transform": 0.19572343682381832,
+        "pixelate": 0.21853463147782026,
+        "jpeg_compression": 0.21401232074745583
+      },
+      "lime": {
+        "gaussian_noise": 0.0031818405868616717,
+        "shot_noise": 0.0143578690502091,
+        "impulse_noise": 0.2973020674472923,
+        "defocus_blur": 0.13843026408677786,
+        "glass_blur": 0.10899486390807823,
+        "motion_blur": 0.06338474000833158,
+        "zoom_blur": 0.09935594604590617,
+        "snow": 0.046218651992652855,
+        "frost": 0.06171817630336715,
+        "fog": 0.020839783243630308,
+        "brightness": 0.04364105234665374,
+        "contrast": 0.024371413217314727,
+        "elastic_transform": 0.0921566080299478,
+        "pixelate": 0.1688634250747656,
+        "jpeg_compression": 0.061516396987514925
+      }
+    },
+    "resnet_cifar100": {
+      "integrated_gradients": {
+        "gaussian_noise": 0.3538498212276327,
+        "shot_noise": 0.38099021414896245,
+        "impulse_noise": 0.43226184109233806,
+        "defocus_blur": 0.5570768056266128,
+        "glass_blur": 0.40416739543780794,
+        "motion_blur": 0.42871036672883756,
+        "zoom_blur": 0.4471372021339189,
+        "snow": 0.3762947819661832,
+        "frost": 0.19158155698734322,
+        "fog": 0.5346223499917659,
+        "brightness": 0.5342310035735932,
+        "contrast": 0.5296251175074453,
+        "elastic_transform": 0.38992845893516087,
+        "pixelate": 0.5136111554554359,
+        "jpeg_compression": 0.4546163642990237
+      },
+      "grad_cam": {
+        "gaussian_noise": 0.4046705882352941,
+        "shot_noise": 0.4256705882352941,
+        "impulse_noise": 0.3867,
+        "defocus_blur": 0.7044176470588235,
+        "glass_blur": 0.45555882352941174,
+        "motion_blur": 0.5694176470588236,
+        "zoom_blur": 0.6017941176470588,
+        "snow": 0.5982882352941176,
+        "frost": 0.5166529411764706,
+        "fog": 0.7484,
+        "brightness": 0.8536176470588234,
+        "contrast": 0.6535176470588236,
+        "elastic_transform": 0.6568647058823528,
+        "pixelate": 0.670605882352941,
+        "jpeg_compression": 0.5630529411764705
+      },
+      "smoothgrad": {
+        "gaussian_noise": 0.6454358772292419,
+        "shot_noise": 0.6771415832055984,
+        "impulse_noise": 0.6102296738778348,
+        "defocus_blur": 0.8417659069739792,
+        "glass_blur": 0.7320568616348707,
+        "motion_blur": 0.777691840084873,
+        "zoom_blur": 0.788571789711155,
+        "snow": 0.800066905480806,
+        "frost": 0.7682766024337905,
+        "fog": 0.7850776029854375,
+        "brightness": 0.9039099047349244,
+        "contrast": 0.7272556425346217,
+        "elastic_transform": 0.7964373375489476,
+        "pixelate": 0.8442493785501054,
+        "jpeg_compression": 0.8026956730990054
+      },
+      "gradient_shap": {
+        "gaussian_noise": 0.18716587032645227,
+        "shot_noise": 0.19798945885039929,
+        "impulse_noise": 0.18096047747295857,
+        "defocus_blur": 0.22143924185320982,
+        "glass_blur": 0.19665966190847814,
+        "motion_blur": 0.2019214182205842,
+        "zoom_blur": 0.20624038074560358,
+        "snow": 0.20811821044164475,
+        "frost": 0.18534621545201835,
+        "fog": 0.2031471609182131,
+        "brightness": 0.23541864434678228,
+        "contrast": 0.19321043759247994,
+        "elastic_transform": 0.20007957271915783,
+        "pixelate": 0.22789668940403085,
+        "jpeg_compression": 0.21264458023467517
+      },
+      "lime": {
+        "gaussian_noise": 0.015129806131059699,
+        "shot_noise": 0.015015220665924024,
+        "impulse_noise": 0.23855092368522343,
+        "defocus_blur": 0.10562607368062982,
+        "glass_blur": 0.11173698890237417,
+        "motion_blur": 0.07293588336033341,
+        "zoom_blur": 0.08276218997894534,
+        "snow": 0.03490569709731689,
+        "frost": 0.04562961619297083,
+        "fog": 0.010606759214292698,
+        "brightness": 0.0409774603655549,
+        "contrast": 0.009366618147625776,
+        "elastic_transform": 0.06360344325296706,
+        "pixelate": 0.14467449009577588,
+        "jpeg_compression": 0.03478405972140811
+      }
+    },
+    "vit_cifar10": {
+      "integrated_gradients": {
+        "gaussian_noise": 0.37755283619272173,
+        "shot_noise": 0.4061826982686118,
+        "impulse_noise": 0.4167590513612458,
+        "defocus_blur": 0.6273623179427106,
+        "glass_blur": 0.38499371287012235,
+        "motion_blur": 0.3885364172378744,
+        "zoom_blur": 0.43140767691606136,
+        "snow": 0.3677988919010359,
+        "frost": 0.20178062429199303,
+        "fog": 0.4506177360896646,
+        "brightness": 0.49074681485516425,
+        "contrast": 0.5905284978164731,
+        "elastic_transform": 0.3480306587198169,
+        "pixelate": 0.5516903625831808,
+        "jpeg_compression": 0.4576815083202622
+      },
+      "smoothgrad": {
+        "gaussian_noise": 0.5077451970727246,
+        "shot_noise": 0.5523212470824408,
+        "impulse_noise": 0.46564320764663186,
+        "defocus_blur": 0.8251860084191519,
+        "glass_blur": 0.6868852591094171,
+        "motion_blur": 0.6892769668766635,
+        "zoom_blur": 0.7246399860230867,
+        "snow": 0.659101810630287,
+        "frost": 0.5162781095054609,
+        "fog": 0.6610508596485097,
+        "brightness": 0.730956842777548,
+        "contrast": 0.6786530893321959,
+        "elastic_transform": 0.6613814370273077,
+        "pixelate": 0.8059465833641254,
+        "jpeg_compression": 0.6977981439759954
+      },
+      "gradient_shap": {
+        "gaussian_noise": 0.17501878557977726,
+        "shot_noise": 0.18676292346851572,
+        "impulse_noise": 0.17080717526057548,
+        "defocus_blur": 0.20326795785785243,
+        "glass_blur": 0.183264134872197,
+        "motion_blur": 0.17834863944064824,
+        "zoom_blur": 0.18453939681996803,
+        "snow": 0.18429791985699365,
+        "frost": 0.17865980134626236,
+        "fog": 0.17988271696228908,
+        "brightness": 0.20315143787023848,
+        "contrast": 0.18757880888561107,
+        "elastic_transform": 0.17557771216628912,
+        "pixelate": 0.20505301510615653,
+        "jpeg_compression": 0.18540864082882988
+      },
+      "lime": {
+        "gaussian_noise": 0.020000404984380236,
+        "shot_noise": 0.03789599878882592,
+        "impulse_noise": 0.1579699584300379,
+        "defocus_blur": 0.16765546921504665,
+        "glass_blur": 0.10220441439355202,
+        "motion_blur": 0.11235061944719547,
+        "zoom_blur": 0.11742908263734995,
+        "snow": 0.0560684339609379,
+        "frost": 0.07359307875404815,
+        "fog": 0.06436085613314768,
+        "brightness": 0.0765630565916942,
+        "contrast": 0.08182765364882844,
+        "elastic_transform": 0.11266700614121629,
+        "pixelate": 0.15498862411494024,
+        "jpeg_compression": 0.08551207866576144
+      }
+    },
+    "vit_cifar100": {
+      "integrated_gradients": {
+        "gaussian_noise": 0.35758552031180835,
+        "shot_noise": 0.3849449913399298,
+        "impulse_noise": 0.3889519626100241,
+        "defocus_blur": 0.5970828439182424,
+        "glass_blur": 0.3722237262392902,
+        "motion_blur": 0.38072388816524916,
+        "zoom_blur": 0.4179586361579593,
+        "snow": 0.3428054372250367,
+        "frost": 0.17668587245493342,
+        "fog": 0.42158522276090116,
+        "brightness": 0.47699704099436346,
+        "contrast": 0.566464840810377,
+        "elastic_transform": 0.33816347992940726,
+        "pixelate": 0.533007499684074,
+        "jpeg_compression": 0.43459884018582257
+      },
+      "smoothgrad": {
+        "gaussian_noise": 0.4526102398649874,
+        "shot_noise": 0.515075029494615,
+        "impulse_noise": 0.425381398990443,
+        "defocus_blur": 0.8074349709091677,
+        "glass_blur": 0.6548914295594884,
+        "motion_blur": 0.673527169434275,
+        "zoom_blur": 0.7043745211490332,
+        "snow": 0.655590331259252,
+        "frost": 0.5479614674058871,
+        "fog": 0.6533152810235975,
+        "brightness": 0.751848056429364,
+        "contrast": 0.6699598648316951,
+        "elastic_transform": 0.6459663083585638,
+        "pixelate": 0.7866889546498024,
+        "jpeg_compression": 0.6821375437701281
+      },
+      "gradient_shap": {
+        "gaussian_noise": 0.14977031943310834,
+        "shot_noise": 0.15955776678902117,
+        "impulse_noise": 0.1405470754520369,
+        "defocus_blur": 0.18665424347024556,
+        "glass_blur": 0.153489441021625,
+        "motion_blur": 0.1587742620605738,
+        "zoom_blur": 0.16530770125038738,
+        "snow": 0.16562284414307812,
+        "frost": 0.15907526399912233,
+        "fog": 0.16285930035057294,
+        "brightness": 0.19035390740889335,
+        "contrast": 0.17062323823336212,
+        "elastic_transform": 0.15537293317552717,
+        "pixelate": 0.18544359994666393,
+        "jpeg_compression": 0.16347247350720417
+      }
+    }
+  },
+  "ranking_results": {
+    "cifar10": {
+      "ranking_matches": 72,
+      "ranking_mismatches": 3,
+      "match_rate_pct": 96.0,
+      "mismatch_details": [
+        {
+          "corruption": "impulse_noise",
+          "severity": 4,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "integrated_gradients",
+            "smoothgrad",
+            "gradient_shap"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.42085720127354564,
+            "smoothgrad": 0.4255859942464018,
+            "gradient_shap": 0.17661882726948283
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.3722336581259642,
+            "smoothgrad": 0.36320681029435126,
+            "gradient_shap": 0.1541487097362699
+          }
+        },
+        {
+          "corruption": "snow",
+          "severity": 5,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "smoothgrad",
+            "gradient_shap",
+            "integrated_gradients"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.21136366481922272,
+            "smoothgrad": 0.7204148453308469,
+            "gradient_shap": 0.1829573620703008
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.17003594958344523,
+            "smoothgrad": 0.4910622509890503,
+            "gradient_shap": 0.17026327129120725
+          }
+        },
+        {
+          "corruption": "contrast",
+          "severity": 1,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "integrated_gradients",
+            "smoothgrad",
+            "gradient_shap"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.8683476737167068,
+            "smoothgrad": 0.8738258740590192,
+            "gradient_shap": 0.22688465078774037
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.8635715530148541,
+            "smoothgrad": 0.8616513189134614,
+            "gradient_shap": 0.2057597345629801
+          }
+        }
+      ]
+    },
+    "cifar100": {
+      "ranking_matches": 72,
+      "ranking_mismatches": 3,
+      "match_rate_pct": 96.0,
+      "mismatch_details": [
+        {
+          "corruption": "impulse_noise",
+          "severity": 4,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "integrated_gradients",
+            "smoothgrad",
+            "gradient_shap"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.3979186895886155,
+            "smoothgrad": 0.5296878488643656,
+            "gradient_shap": 0.16319367433239215
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.34781415410391026,
+            "smoothgrad": 0.32707676410859243,
+            "gradient_shap": 0.12714708494819402
+          }
+        },
+        {
+          "corruption": "impulse_noise",
+          "severity": 5,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "integrated_gradients",
+            "smoothgrad",
+            "gradient_shap"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.3780666971577594,
+            "smoothgrad": 0.4611633218676391,
+            "gradient_shap": 0.15043803122893637
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.3214212716861577,
+            "smoothgrad": 0.27292245323311476,
+            "gradient_shap": 0.11057440152054045
+          }
+        },
+        {
+          "corruption": "snow",
+          "severity": 5,
+          "resnet": [
+            "smoothgrad",
+            "integrated_gradients",
+            "gradient_shap"
+          ],
+          "vit": [
+            "smoothgrad",
+            "gradient_shap",
+            "integrated_gradients"
+          ],
+          "resnet_scores": {
+            "integrated_gradients": 0.18926846575726183,
+            "smoothgrad": 0.7575893478416535,
+            "gradient_shap": 0.18641945979635818
+          },
+          "vit_scores": {
+            "integrated_gradients": 0.1418323088815713,
+            "smoothgrad": 0.4984680262672847,
+            "gradient_shap": 0.14941727802162758
+          }
+        }
+      ]
+    }
+  },
+  "grand_means": {
+    "cifar10": {
+      "resnet": {
+        "integrated_gradients": {
+          "mean": 0.45788089574401275,
+          "std": 0.14775197233823611,
+          "n": 75
+        },
+        "smoothgrad": {
+          "mean": 0.7154581796802977,
+          "std": 0.12021175765541622,
+          "n": 75
+        },
+        "gradient_shap": {
+          "mean": 0.20199714769286817,
+          "std": 0.01974295461840127,
+          "n": 75
+        }
+      },
+      "vit": {
+        "integrated_gradients": {
+          "mean": 0.44374324946036003,
+          "std": 0.15169329780054275,
+          "n": 75
+        },
+        "smoothgrad": {
+          "mean": 0.662174409099318,
+          "std": 0.12600392260988752,
+          "n": 75
+        },
+        "gradient_shap": {
+          "mean": 0.18515582050830862,
+          "std": 0.015345547362962718,
+          "n": 75
+        }
+      }
+    },
+    "cifar100": {
+      "resnet": {
+        "integrated_gradients": {
+          "mean": 0.44433401332658606,
+          "std": 0.1392181991671758,
+          "n": 75
+        },
+        "smoothgrad": {
+          "mean": 0.7735106315356064,
+          "std": 0.09303335786844859,
+          "n": 75
+        },
+        "gradient_shap": {
+          "mean": 0.20468257386478791,
+          "std": 0.020970965994224725,
+          "n": 75
+        }
+      },
+      "vit": {
+        "integrated_gradients": {
+          "mean": 0.42422425275399733,
+          "std": 0.15002687304960965,
+          "n": 75
+        },
+        "smoothgrad": {
+          "mean": 0.6473187565647295,
+          "std": 0.1330626903442532,
+          "n": 75
+        },
+        "gradient_shap": {
+          "mean": 0.1644707049429693,
+          "std": 0.018523147766724105,
+          "n": 75
+        }
+      }
+    }
+  }
+}
